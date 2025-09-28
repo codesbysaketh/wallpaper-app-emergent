@@ -162,7 +162,7 @@ async def generate_wallpaper(request: QuoteRequest):
         # Generate wallpapers
         images = await image_gen.generate_images(
             prompt=wallpaper_prompt,
-            model="imagen-3.0-generate-002",
+            model="gemini-2.5-flash-image",
             number_of_images=3
         )
         
