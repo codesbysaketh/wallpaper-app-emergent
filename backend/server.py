@@ -33,7 +33,8 @@ api_router = APIRouter(prefix="/api")
 
 # Initialize LLM and Image Generation
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY')
-image_gen = GeminiImageGeneration(api_key=EMERGENT_LLM_KEY)
+GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY')
+image_gen = GeminiImageGeneration(api_key=GEMINI_API_KEY)
 
 # Define Models
 class QuoteRequest(BaseModel):
